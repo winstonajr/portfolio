@@ -1,3 +1,106 @@
 @import "tailwindcss";
 
 @custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-canvas: #f7f6f2;
+  --bg-surface: #ffffff;
+  --bg-muted: #eeece5;
+  --border-hairline: #dcd8ce;
+  --border-strong: #111317;
+  --text-primary: #0d0f12;
+  --text-secondary: #434750;
+  --text-muted: #696e78;
+  --accent-primary: #c84b31;
+  --accent-primary-hover: #ae3c24;
+  --accent-primary-fg: #ffffff;
+  --accent-cobalt: #1d4ed8;
+  --grid-line: rgba(13, 15, 18, 0.045);
+}
+
+.dark {
+  --bg-canvas: #0d0f12;
+  --bg-surface: #13161b;
+  --bg-muted: #191d24;
+  --border-hairline: #232730;
+  --border-strong: #e8e6e0;
+  --text-primary: #f3f2ee;
+  --text-secondary: #a8acb5;
+  --text-muted: #7b808c;
+  --accent-primary: #df5e43;
+  --accent-primary-hover: #e87259;
+  --accent-primary-fg: #0d0f12;
+  --accent-cobalt: #3b82f6;
+  --grid-line: rgba(243, 242, 238, 0.045);
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans), system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    caret-color: var(--accent-primary);
+  }
+
+  ::selection {
+    background-color: color-mix(in srgb, var(--accent-cobalt) 20%, transparent);
+    color: var(--text-primary);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-cobalt);
+    outline-offset: 2px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--bg-canvas);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--border-hairline);
+    border: 2px solid var(--bg-canvas);
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--text-muted);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display), system-ui, sans-serif;
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-blueprint-grid {
+  background-image: linear-gradient(to right, var(--grid-line) 1px, transparent 1px);
+  background-size: calc(100% / 12) 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

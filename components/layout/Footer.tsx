@@ -1,5 +1,5 @@
 import { PersonalInfo } from "@/types";
-import { Github, Linkedin, Instagram, Heart } from "lucide-react";
+import { Github, Linkedin, Instagram } from "lucide-react";
 
 export default function Footer({
   personalInfo,
@@ -9,65 +9,70 @@ export default function Footer({
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 transition-colors duration-500 py-12">
-      <div className="max-w-7xl mx-auto px-6 md:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
-        
-        {/* Left Side: Brand & Copyright */}
-        <div className="text-center md:text-left">
-          <p className="text-sm font-extrabold text-slate-900 dark:text-white tracking-tight">
-            Winston Almeida Jr<span className="text-sky-500">.</span>
+    <footer className="border-t border-[var(--border-hairline)] bg-[var(--bg-canvas)] py-10">
+      <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-4 sm:px-6 md:flex-row md:items-center lg:px-8">
+        <div>
+          <p className="font-display text-sm font-extrabold uppercase text-[var(--text-primary)]">
+            {personalInfo.name}
           </p>
-          <p className="text-xs text-slate-500 dark:text-slate-550 mt-1">
-            &copy; {currentYear} Todos os direitos reservados.
+          <p className="font-mono-tech mt-1 text-xs text-[var(--text-muted)]">
+            &copy; {currentYear} · São Luís, MA · Engenharia de Software
           </p>
         </div>
 
-        {/* Middle Side: Navigation Quick Links */}
-        <div className="flex flex-wrap justify-center gap-6 text-xs font-bold text-slate-500 dark:text-slate-400">
-          <a href="#about" className="hover:text-sky-500 transition-colors">Sobre</a>
-          <a href="#projects" className="hover:text-sky-500 transition-colors">Projetos</a>
-          <a href="#skills" className="hover:text-sky-500 transition-colors">Skills</a>
-          <a href="#journey" className="hover:text-sky-500 transition-colors">Jornada</a>
-          <a href="#contact" className="hover:text-sky-500 transition-colors">Contato</a>
-        </div>
+        <nav
+          aria-label="Links do rodapé"
+          className="flex flex-wrap gap-6 text-xs font-medium text-[var(--text-secondary)]"
+        >
+          <a href="#about" className="transition-colors hover:text-[var(--text-primary)]">
+            Sobre
+          </a>
+          <a href="#projects" className="transition-colors hover:text-[var(--text-primary)]">
+            Projetos
+          </a>
+          <a href="#skills" className="transition-colors hover:text-[var(--text-primary)]">
+            Habilidades
+          </a>
+          <a href="#journey" className="transition-colors hover:text-[var(--text-primary)]">
+            Trajetória
+          </a>
+          <a href="#certifications" className="transition-colors hover:text-[var(--text-primary)]">
+            Certificações
+          </a>
+          <a href="#contact" className="transition-colors hover:text-[var(--text-primary)]">
+            Contato
+          </a>
+        </nav>
 
-        {/* Right Side: Social Media links & Heart Credit */}
-        <div className="flex flex-col items-center md:items-end gap-2">
-          <div className="flex gap-4">
-            <a
-              href={personalInfo.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-slate-500 hover:text-sky-500 transition-colors"
-              aria-label="GitHub"
-            >
-              <Github size={18} />
-            </a>
-            <a
-              href={personalInfo.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-slate-500 hover:text-sky-500 transition-colors"
-              aria-label="LinkedIn"
-            >
-              <Linkedin size={18} />
-            </a>
-            <a
-              href={personalInfo.instagram}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-slate-500 hover:text-sky-500 transition-colors"
-              aria-label="Instagram"
-            >
-              <Instagram size={18} />
-            </a>
-          </div>
-          
-          <p className="text-[10px] text-slate-500 dark:text-slate-500 flex items-center gap-1">
-            Feito com <Heart size={10} className="text-red-500 fill-red-500" /> & Next.js
-          </p>
+        <div className="flex items-center gap-2.5">
+          <a
+            href={personalInfo.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+            className="flex h-8 w-8 items-center justify-center border border-[var(--border-hairline)] bg-[var(--bg-surface)] text-[var(--text-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]"
+          >
+            <Github size={15} />
+          </a>
+          <a
+            href={personalInfo.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            className="flex h-8 w-8 items-center justify-center border border-[var(--border-hairline)] bg-[var(--bg-surface)] text-[var(--text-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]"
+          >
+            <Linkedin size={15} />
+          </a>
+          <a
+            href={personalInfo.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            className="flex h-8 w-8 items-center justify-center border border-[var(--border-hairline)] bg-[var(--bg-surface)] text-[var(--text-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]"
+          >
+            <Instagram size={15} />
+          </a>
         </div>
-
       </div>
     </footer>
   );

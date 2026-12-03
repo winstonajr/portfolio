@@ -1,57 +1,127 @@
 [
   {
-    "title": "Especialização em Go: Fundamentos, Bancos de Dados e APIs REST",
+    "title": "Git e GitHub: Guia definitivo na era da IA",
     "issuer": "Rocketseat",
-    "period": "2026"
+    "period": "Out 2026"
   },
   {
-    "title": "Formação Java & Fundamentos de Spring Boot",
+    "title": "Java (Java & Spring Boot)",
     "issuer": "Rocketseat",
-    "period": "2026"
+    "period": "Jul 2026"
   },
   {
-    "title": "Containers com Docker e Docker Compose",
-    "issuer": "Rocketseat",
-    "period": "2026"
-  },
-  {
-    "title": "Conceitos Avançados de HTTP Servers & Microsserviços",
-    "issuer": "Rocketseat",
-    "period": "2026"
-  },
-  {
-    "title": "Fundamentos da Cultura DevOps & CI/CD",
-    "issuer": "Rocketseat",
-    "period": "2026"
-  },
-  {
-    "title": "Especialização Next.js (App Router e Testes)",
-    "issuer": "Rocketseat",
-    "period": "2025 - 2026"
-  },
-  {
-    "title": "Treinamento em Controle de Qualidade TQC",
+    "title": "Programa de Experiência Prática - TQC - 2026/01",
     "issuer": "QaCoders Academy",
-    "period": "2025"
+    "period": "Abr 2026"
   },
   {
-    "title": "Back End Node.js & APIs",
+    "title": "Back End Node.js",
+    "issuer": "Origamid",
+    "period": "Mar 2026"
+  },
+  {
+    "title": "Banco de Dados SQLite",
     "issuer": "Origamid",
     "period": "Fev 2026"
   },
   {
-    "title": "Banco de Dados Relacionais & SQLite",
+    "title": "Next.js",
     "issuer": "Origamid",
     "period": "Fev 2026"
   },
   {
-    "title": "TypeScript Avançado",
+    "title": "TypeScript para Iniciantes",
     "issuer": "Origamid",
     "period": "Jan 2026"
   },
   {
-    "title": "UI/UX Design Avançado & Design Systems",
-    "issuer": "Origamid & Alura",
-    "period": "2025"
+    "title": "Tailwind CSS",
+    "issuer": "Origamid",
+    "period": "Dez 2025"
+  },
+  {
+    "title": "Treinamento em Controle de Qualidade TQC - Multidisciplinar",
+    "issuer": "QaCoders Academy",
+    "period": "Dez 2025"
+  },
+  {
+    "title": "React Completo",
+    "issuer": "Origamid",
+    "period": "Dez 2025"
+  },
+  {
+    "title": "JavaScript Completo ES6",
+    "issuer": "Origamid",
+    "period": "Dez 2025"
+  },
+  {
+    "title": "UI Design Avançado",
+    "issuer": "Origamid",
+    "period": "Nov 2025"
+  },
+  {
+    "title": "CSS Grid Layout",
+    "issuer": "Origamid",
+    "period": "Nov 2025"
+  },
+  {
+    "title": "CSS Flexbox",
+    "issuer": "Origamid",
+    "period": "Nov 2025"
+  },
+  {
+    "title": "HTML e CSS para Iniciantes",
+    "issuer": "Origamid",
+    "period": "Nov 2025"
+  },
+  {
+    "title": "UI Design para Iniciantes",
+    "issuer": "Origamid",
+    "period": "Nov 2025"
+  },
+  {
+    "title": "Formação UX Design",
+    "issuer": "Alura",
+    "period": "Out 2025"
+  },
+  {
+    "title": "Next.js App Router e Testes",
+    "issuer": "Rocketseat",
+    "period": "Out 2025"
+  },
+  {
+    "title": "Curso de JavaScript e TypeScript do básico ao avançado JS/TS",
+    "issuer": "Udemy",
+    "period": "Ago 2025"
+  },
+  {
+    "title": "Ri Happy - Front-end do Zero",
+    "issuer": "DIO",
+    "period": "Mai 2025"
+  },
+  {
+    "title": "Curso Web Moderno Completo com JavaScript + Projetos",
+    "issuer": "Udemy",
+    "period": "Mai 2025"
+  },
+  {
+    "title": "Imersão Front-End 2ª Edição",
+    "issuer": "Alura",
+    "period": "Fev 2025"
+  },
+  {
+    "title": "O básico de Git e GitHub",
+    "issuer": "Rocketseat",
+    "period": "Fev 2025"
+  },
+  {
+    "title": "Discover",
+    "issuer": "Rocketseat",
+    "period": "Fev 2025"
+  },
+  {
+    "title": "Conectar",
+    "issuer": "Rocketseat",
+    "period": "Jun 2022"
   }
 ]

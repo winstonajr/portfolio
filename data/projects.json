@@ -15,7 +15,21 @@
     ],
     "liveUrl": "",
     "githubUrl": "https://github.com/winstonajr/finlo",
-    "imageUrl": "/project-finantrack-backend.png"
+    "imageUrl": ""
+  },
+  {
+    "name": "Argus - Monitor de Disponibilidade NOC",
+    "description": "Monitor leve de disponibilidade NOC desenvolvido em Go com diagnóstico de causa raiz entre camadas, atualizações em tempo real via Server-Sent Events (SSE), rastreamento de certificados SSL/TLS, alertas multi-canal, persistência em SQLite e exposição de métricas Prometheus.",
+    "technologies": [
+      "Go",
+      "SSE",
+      "SQLite",
+      "Prometheus",
+      "Docker"
+    ],
+    "liveUrl": "https://hub.docker.com/r/winajr/argus",
+    "githubUrl": "https://github.com/winstonajr/argus",
+    "imageUrl": ""
   },
   {
     "name": "Koryvi & Koryvi License Manager",
@@ -30,8 +44,8 @@
       "Ed25519"
     ],
     "liveUrl": "",
-    "githubUrl": "https://github.com/winstonajr/Koryvi",
-    "imageUrl": "/project-koryvi.png"
+    "githubUrl": "",
+    "imageUrl": ""
   },
   {
     "name": "DashDrop - Self-Hosted File Sharing",
@@ -46,7 +60,7 @@
     ],
     "liveUrl": "",
     "githubUrl": "https://github.com/winstonajr/dashdrop",
-    "imageUrl": "/project-conectando-leitores.png"
+    "imageUrl": ""
   },
   {
     "name": "Órbita - Android TV Remote",
@@ -59,7 +73,7 @@
     ],
     "liveUrl": "",
     "githubUrl": "https://github.com/winstonajr/tv_remote",
-    "imageUrl": "/project-drvinicius.png"
+    "imageUrl": ""
   },
   {
     "name": "FinanTrack - Aplicação Web",
@@ -74,7 +88,7 @@
     ],
     "liveUrl": "https://finantrack-alpha.vercel.app",
     "githubUrl": "https://github.com/winstonajr/finantrack-frontend",
-    "imageUrl": "/project-finantrack-frontend.png"
+    "imageUrl": ""
   },
   {
     "name": "FinanTrack - API",
@@ -89,7 +103,7 @@
     ],
     "liveUrl": "",
     "githubUrl": "https://github.com/winstonajr/finantrack-backend",
-    "imageUrl": "/project-finantrack-backend.png"
+    "imageUrl": ""
   },
   {
     "name": "Dr. Vinícius Fonseca - Veterinário Domiciliar",
@@ -97,14 +111,14 @@
     "technologies": [
       "Next.js",
       "TypeScript",
-      "Tailwindcss",
+      "Tailwind CSS",
       "Sanity.io",
       "Framer Motion",
       "Vercel"
     ],
     "liveUrl": "https://www.drviníciusfonseca.vet.br",
     "githubUrl": "https://github.com/winstonajr/dr-vinicius-fonseca-vet",
-    "imageUrl": "/project-drvinicius.png"
+    "imageUrl": ""
   },
   {
     "name": "Portal Institucional - Igreja IADEVIB",
@@ -112,13 +126,13 @@
     "technologies": [
       "Next.js",
       "TypeScript",
-      "Tailwindcss",
+      "Tailwind CSS",
       "Supabase",
       "OneSignal",
       "Vercel"
     ],
     "liveUrl": "https://www.iadevib.com.br",
     "githubUrl": "",
-    "imageUrl": "/project-iadevib.png"
+    "imageUrl": ""
   }
 ]

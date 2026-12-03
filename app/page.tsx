@@ -9,7 +9,6 @@ import {
   SkillsData,
 } from "@/types";
 
-import { CursorSpotlight } from "@/hooks/CursorSpotlight";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 
@@ -35,11 +34,10 @@ const skills: SkillsData = skillsData;
 
 export default function PortfolioPage() {
   return (
-    <div className="relative w-full overflow-x-hidden bg-slate-50 dark:bg-slate-950 text-slate-700 dark:text-slate-300 antialiased selection:bg-sky-500/20">
-      <CursorSpotlight />
+    <div className="min-h-screen w-full overflow-x-hidden bg-[var(--bg-canvas)] text-[var(--text-primary)]">
       <Header personalInfo={personalInfo} />
 
-      <main className="relative z-10 w-full">
+      <main className="w-full">
         <Hero personalInfo={personalInfo} />
         <About personalInfo={personalInfo} />
         <Projects projects={projects} />

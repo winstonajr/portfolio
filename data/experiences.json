@@ -15,17 +15,38 @@
   },
   {
     "type": "volunteer",
-    "title": "Desenvolvedor Front-end (Voluntário)",
-    "company": "FreeHelper | Fundação de Amparo a Miséria Nacional",
-    "period": "Ago 2025 - Set 2025",
-    "description": "Desenvolvimento completo do novo site institucional da fundação com foco em impacto social, acessibilidade e usabilidade em um projeto voluntário intensivo de 60 horas."
+    "title": "Infraestrutura de TI (Voluntário)",
+    "company": "FreeHelper",
+    "period": "Nov 2025 - Presente",
+    "description": "Atuação como voluntário especializado em Infraestrutura de TI através da plataforma FreeHelper (Ciência e tecnologia)."
   },
   {
     "type": "volunteer",
-    "title": "Instrutor (Voluntário)",
-    "company": "Rede de Aplicação de Ciência e Tecnologia",
-    "period": "Set 2022 - Mar 2023",
-    "description": "Ensino de conceitos fundamentais de programação e lógica em Python para alunos do ensino médio da rede pública, com acompanhamento pedagógico individualizado."
+    "title": "Desenvolvedor Voluntário",
+    "company": "FreeHelper",
+    "period": "2025",
+    "description": "Prestação de serviço voluntário especializado em desenvolvimento de software para ONG através da plataforma FreeHelper (Serviço social)."
+  },
+  {
+    "type": "volunteer",
+    "title": "Desenvolvedor Front-end (Voluntário)",
+    "company": "FreeHelper",
+    "period": "Ago 2025 - Set 2025",
+    "description": "Desenvolvimento completo do novo site institucional com foco em impacto social, acessibilidade e usabilidade em projeto voluntário pela plataforma FreeHelper."
+  },
+  {
+    "type": "volunteer",
+    "title": "Instrutor Voluntário – Introdução à Programação com Python",
+    "company": "Rede de Aplicação de Ciência e Tecnologia - ReACT",
+    "period": "Mar 2023 - Jun 2023",
+    "description": "Atuação como instrutor voluntário em curso de introdução à programação em Python para alunos do ensino médio da rede pública, com acompanhamento pedagógico individualizado."
+  },
+  {
+    "type": "volunteer",
+    "title": "Instrutor Voluntário – Introdução à Programação com Python",
+    "company": "Rede de Aplicação de Ciência e Tecnologia - ReACT",
+    "period": "Set 2022 - Dez 2022",
+    "description": "Ensino de conceitos fundamentais de programação, algoritmos e lógica em Python para alunos do ensino médio da rede pública."
   },
   {
     "type": "education",
